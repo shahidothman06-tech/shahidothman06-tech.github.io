@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shahid Sarwar portfolio</title>
+<meta name="description" content="Shahid Sarwar, Head of Digital Products &amp; Engineering. Android apps on Google Play, experience, skills and credentials.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f6f8fb;--panel:#ffffff;--ink:#0f172a;--soft:#334155;--dusk:#64748b;--rose:#1d4ed8;--line:#e2e8f0;--accent-ink:#1e40af}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.01em;color:var(--ink)}
+h1{font-weight:700;font-size:clamp(36px,5vw,56px)}
+h2{font-weight:700;font-size:clamp(24px,3vw,32px);margin-bottom:24px}
+h3{font-weight:600;font-size:18px}
+p{margin:0}
+a{color:var(--rose)}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto}
+nav b{font-weight:700;margin-right:auto;white-space:nowrap}
+nav a{color:var(--soft);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--rose)}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{color:var(--accent-ink);font-size:17px;margin:14px 0 18px;font-weight:600}
+.lead{color:var(--soft);font-size:17px;max-width:62ch}
+.meta{color:var(--dusk);font-size:15px;margin-top:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid #cbd5e1;color:var(--ink);background:#fff}
+.btn:hover{border-color:var(--rose)}
+.btn.main{background:var(--rose);color:#fff;border-color:var(--rose)}
+.btn.main:hover{background:var(--accent-ink)}
+.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.icongrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:420px;margin-left:auto;width:100%}
+.icongrid img{width:100%;aspect-ratio:1;border-radius:22%;display:block;border:1px solid var(--line)}
+.icongrid figcaption{grid-column:1/-1;color:var(--dusk);font-size:14px;margin-top:4px}
+.figs{background:var(--bg2);border-block:1px solid var(--line)}
+.figs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px}
+.fig strong{display:block;font-weight:700;font-size:clamp(30px,3.4vw,40px);line-height:1;color:var(--ink)}
+.life{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;counter-reset:st}
+.life ul{list-style:none;margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.life ul li{border:0;padding:3px 0 3px 16px;background:none;position:relative;font-size:14px;color:var(--soft)}
+.life ul li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--rose);margin:0}
+.life>li{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--panel);counter-increment:st}
+.life>li::before{content:counter(st);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#eff6ff;color:var(--accent-ink);font-weight:700;font-size:13px;margin-bottom:10px}
+.life b{display:block;font-size:17px;color:var(--ink)}
+.life span{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.fig span{display:block;color:var(--soft);font-size:15px;margin-top:8px}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.app{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.app .top{display:flex;gap:14px;align-items:center}
+.ic{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center}img.ic{display:block}.pub img{flex:none;width:40px;height:40px;border-radius:10px}
+.tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--bg2);color:var(--soft);width:max-content}
+.tag.live{background:#dcfce7;color:#166534;font-weight:600}
+.app p{color:var(--soft);font-size:15px}
+.stackl{font-size:13px;color:var(--dusk)}
+.app a{font-weight:600;font-size:15px;margin-top:auto;padding-top:6px}
+.store{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.pub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.pub>span{color:var(--dusk);font-size:14px}.pub ul{list-style:none;padding:0;margin:12px 0 0}.pub li{border-top:1px solid var(--line)}.pub li a{display:flex;align-items:center;gap:14px;padding:10px 0;min-height:44px;color:var(--ink);text-decoration:none;font-size:15px}.pub li a:hover,.pub li a:focus-visible{color:var(--rose)}
+.note{color:var(--dusk);font-size:14px;margin-top:18px}
+.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.more span{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:14px;color:var(--soft)}
+.tl{position:relative}
+.axis{display:flex;justify-content:space-between;color:var(--dusk);font-size:13px;margin:0 0 10px}
+.row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.row h3{font-size:17px}
+.row .co{color:var(--soft);font-size:15px}
+.row .when{color:var(--dusk);font-size:14px;margin-top:4px}
+.track{position:relative;height:8px;background:#e2e8f0;border-radius:4px;margin:6px 0 14px}
+.track i{position:absolute;top:0;bottom:0;border-radius:4px;background:#94a3b8}
+.track i.now{background:var(--rose)}
+.row ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.row li+li{margin-top:4px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sk{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.sk h3{margin-bottom:12px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:4px 10px;border-radius:6px;background:var(--bg2);color:var(--soft)}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.creds h2{font-size:22px}
+.creds ul{list-style:none;padding:0;margin:0}
+.creds li{padding:12px 0;border-top:1px solid var(--line)}
+.creds li b{display:block;font-weight:600}
+.creds li span{color:var(--dusk);font-size:14px}
+footer{background:#0f172a;color:#e2e8f0}
+footer h2{margin-bottom:12px;color:#fff}
+footer p{max-width:56ch;font-size:17px}
+footer .btn{border-color:#475569;color:#fff;background:transparent}
+footer .btn.main{background:#fff;color:#0f172a;border-color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.icongrid{margin:0;max-width:360px}.row{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.show{display:grid;grid-template-columns:minmax(220px,280px) 1fr;gap:clamp(20px,4vw,40px);align-items:start}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tab{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);color:var(--soft);border-radius:10px;padding:10px 12px;font:500 15px/1.25 Inter,system-ui,sans-serif;cursor:pointer;min-height:56px}
+.tab .new{margin-left:auto;font:600 11px/1 Inter,system-ui,sans-serif;font-style:normal;color:#166534;background:#dcfce7;border-radius:6px;padding:4px 6px}
+.tab img{width:36px;height:36px;border-radius:9px;flex:none}
+.tab:hover{border-color:#94a3b8;color:var(--ink)}
+.tab[aria-selected=true]{background:#eff6ff;border-color:var(--rose);color:var(--ink)}
+.tab:focus-visible,.nav-b:focus-visible,.th:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.stage{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,36px);align-items:center}
+.frame{position:relative;width:clamp(220px,24vw,300px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#0f172a;border:6px solid #0f172a}
+.frame.wide{width:clamp(260px,42vw,540px);aspect-ratio:16/9;border-radius:14px}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s ease}
+.frame img.on{opacity:1}
+.sinfo h3{font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.2;margin-bottom:8px}
+.sinfo p{color:var(--soft);margin-bottom:16px;max-width:46ch}
+.sinfo .meta{color:var(--dusk);font-size:14px;margin-bottom:18px}
+.ctrl{display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+.nav-b{width:44px;height:44px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.nav-b:hover{border-color:var(--rose)}
+.ths{display:flex;gap:8px}
+.th{width:44px;height:64px;border-radius:6px;overflow:hidden;border:2px solid transparent;padding:0;background:none;cursor:pointer;opacity:.5}
+.th.wide{width:84px;height:48px}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th[aria-current=true]{border-color:var(--rose);opacity:1}
+.play{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;background:var(--rose);color:#fff;font-weight:600;text-decoration:none;min-height:44px}
+.play:hover{background:var(--accent-ink)}
+@media (max-width:860px){
+ .show{grid-template-columns:1fr}
+ .tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+ .tab{flex:none;width:auto;scroll-snap-align:start}
+ .stage{grid-template-columns:1fr;justify-items:center;text-align:left}
+ .sinfo{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.frame img{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Shahid Sarwar</b><a href="#showcase">Recent</a><a href="#lifecycle">Idea to growth</a><a href="#work">All apps</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band"><div class="wrap hero">
+ <div>
+  <h1>Shahid Sarwar</h1>
+  <p class="role">Head of Digital Products &amp; Engineering · 10+ years</p>
+  <p class="lead">I lead engineering teams and ship digital products. Today I lead a 15-person team building Android apps. I write most of the code myself, and I lead the UI/UX and digital marketing teams across the full product lifecycle, from idea and design to launch and growth. 20 of our apps are live on Google Play. Before that I ran IT for 3 construction sites and 1,000+ users in Saudi Arabia, and led product as a Chief Product Officer.</p>
+  <p class="meta">Jeddah, Saudi Arabia · Specialist Member, Saudi Council of Engineers</p>
+  <div class="btns">
+   <a class="btn main" href="https://www.linkedin.com/in/shahid-sarwar/">LinkedIn</a>
+   <a class="btn" href="https://github.com/shahidothman06-tech">GitHub</a>
+   <a class="btn" href="#contact">Email</a>
+  </div>
+ </div>
+ <figure class="icongrid" aria-label="Icons of some of my apps on Google Play">
+  <img src="icons/ayahpath.png" alt="AyahPath">
+  <img src="icons/gpscamera.png" alt="GPS Map Camera">
+  <img src="icons/sweep.png" alt="Hidden Camera Detector">
+  <img src="icons/sosworld.png" alt="SOS World">
+  <img src="icons/wtmp.png" alt="WTMP Guard">
+  <img src="icons/parkin.png" alt="ParkIn">
+  <img src="icons/statussaver.png" alt="Status Saver">
+  <img src="icons/mic.png" alt="Mic to Speaker">
+  <figcaption>A few of the 20 apps I've shipped on Google Play</figcaption>
+ </figure>
+</div></header>
+
+<section class="band figs" aria-label="Career highlights"><div class="wrap">
+ <div class="fig"><strong>20</strong><span>apps live on Google Play across three developer accounts</span></div>
+ <div class="fig"><strong>15</strong><span>engineers hired, led and mentored across backend, frontend, mobile and DevOps</span></div>
+ <div class="fig"><strong>99.5%</strong><span>system uptime across 3 construction sites and 1,000+ users</span></div>
+ <div class="fig"><strong>20%</strong><span>lower IT costs on a $500K annual budget</span></div>
+ <div class="fig"><strong>30%</strong><span>shorter delivery timelines after bringing in Agile as Chief Product Officer</span></div>
+ <div class="fig"><strong>35%</strong><span>growth in acquisition, engagement and revenue as Product Manager</span></div>
+</div></section>
+
+<section class="band" id="lifecycle" aria-labelledby="lifeH"><div class="wrap">
+ <h2 id="lifeH">From product idea to growth</h2>
+ <p class="lead" style="margin:-12px 0 28px;color:var(--soft)">I take each app through every stage myself: I write most of the code, and I lead the UI/UX and digital marketing teams.</p>
+ <ol class="life">
+  <li><b>Idea</b><span>Start from a real user problem, like finding a parked car in a multi-floor garage or following Umrah step by step.</span><ul><li>Product strategy and roadmap</li><li>Goals set as OKRs and KPIs</li><li>Decisions driven by analytics</li></ul></li>
+  <li><b>Plan</b><span>Turn the idea into a backlog the team can deliver.</span><ul><li>Agile and Scrum sprints</li><li>Jira and monday.com</li><li>Scope, risks and release dates</li></ul></li>
+  <li><b>Design</b><span>I lead the UI/UX team from flows to final screens.</span><ul><li>Design systems, like WTMP Guard's day and night theme</li><li>Right-to-left layouts for 19 languages</li><li>Store screenshots that explain the app</li></ul></li>
+  <li><b>Build</b><span>I write most of the code myself.</span><ul><li>Kotlin, Java and Jetpack Compose</li><li>Firebase and REST APIs</li><li>Play Billing, subscriptions and AdMob</li><li>Code review standards and automated tests</li></ul></li>
+  <li><b>Ship</b><span>Every release goes out through an automated pipeline.</span><ul><li>CI/CD with GitHub Actions and Docker builds</li><li>Signing keys kept in encrypted secrets</li><li>Google Play releases and monitoring</li></ul></li>
+  <li><b>Grow</b><span>I lead the digital marketing team after launch.</span><ul><li>Google Ads and Meta Ads campaigns</li><li>ASO and SEO</li><li>Conversion tracking and A/B tests</li><li>YouTube content for the TubersX channel</li></ul></li>
+ </ol>
+</div></section>
+
+<section class="band" id="showcase" aria-labelledby="recentH"><div class="wrap">
+ <h2 id="recentH">Recent development</h2>
+ <p class="lead" style="margin:-12px 0 28px;color:var(--soft)">My newest apps, published under my TubersX developer account, come first. Pick any app to flip through its screens from Google Play. <a href="https://play.google.com/store/apps/dev?id=5144594794607731320">See all TubersX apps</a></p>
+ <div class="show">
+  <div class="tabs" id="sTabs" role="tablist" aria-label="Apps"></div>
+  <div class="stage" id="sStage" role="tabpanel">
+   <div class="frame" id="sFrame" aria-live="polite"></div>
+   <div class="sinfo">
+    <h3 id="sName"></h3>
+    <p class="meta" id="sMeta"></p>
+    <p id="sDesc"></p>
+    <div class="ctrl">
+     <button class="nav-b" id="sPrev" type="button" aria-label="Previous screen">&#8249;</button>
+     <div class="ths" id="sThumbs"></div>
+     <button class="nav-b" id="sNext" type="button" aria-label="Next screen">&#8250;</button>
+    </div>
+    <a class="play" id="sLink" target="_blank" rel="noopener">View on Google Play</a>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <h2>20 apps live on Google Play</h2>
+ <p class="lead" style="margin-bottom:24px">Published across three developer accounts I run.</p>
+ <div class="store" id="store"></div>
+ 
+</div></section>
+
+<section class="band" id="experience" style="background:var(--bg2)"><div class="wrap">
+ <h2>Ten years across product, engineering and IT</h2>
+ <div class="axis"><span>2015</span><span>2018</span><span>2021</span><span>2024</span><span>2026</span></div>
+ <div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+ <h2>What I bring to a team</h2>
+ <div class="skills" id="sk"></div>
+</div></section>
+
+<section class="band" id="credentials" style="background:var(--bg2)"><div class="wrap creds">
+ <div><h2>Education</h2><ul>
+  <li><b>Certificate in Corporate Strategies</b><span>University of London · 2022 to 2023</span></li>
+  <li><b>BS in Computer Science</b><span>University of Malakand · 2011 to 2015</span></li>
+ </ul></div>
+ <div><h2>Certifications</h2><ul>
+  <li><b>CCNA, Cisco Certified Network Associate</b><span>Cisco</span></li>
+  <li><b>Agile Project Management</b><span>Google · 2024</span></li>
+  <li><b>Agile with Atlassian Jira</b><span>Atlassian · 2023</span></li>
+  <li><b>Foundations of Project Management</b><span>Google</span></li>
+  <li><b>Google Analytics and Google Ads</b><span>Ads: Search, Apps, Shopping and Offline Sales</span></li>
+ </ul></div>
+ <div><h2>Membership</h2><ul>
+  <li><b>Saudi Council of Engineers</b><span>Specialist Member, Computer Science · since June 2026</span></li>
+ </ul>
+ <h2 style="margin-top:36px">Languages</h2><ul>
+  <li><b>English</b><span>Fluent</span></li>
+  <li><b>Urdu</b><span>Native</span></li>
+ </ul></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+ <h2>Let's talk</h2>
+ <p>Open to senior engineering and product leadership roles in Saudi Arabia. Available immediately. References on request.</p>
+ <p style="margin-top:14px;font-weight:600">shahidothman06@gmail.com</p>
+ <div class="btns">
+  <a class="btn main" href="https://www.linkedin.com/in/shahid-sarwar/">LinkedIn</a>
+  <a class="btn" href="https://github.com/shahidothman06-tech">GitHub</a>
+  <a class="btn" href="mailto:shahidothman06@gmail.com">Send an email</a>
+ </div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const apps=[
+ {n:'AyahPath: Umrah Guide 3D, Hajj',img:'icons/ayahpath.png',i:'kaaba',c:'#e8c776',r:1,s:'On Google Play',live:1,d:'Step-by-step Umrah and Hajj guide in 3D and VR, with the Quran in translation and prayer times. Published under my TubersX developer account.',t:'Android · 3D/VR · localization',u:'https://play.google.com/store/apps/details?id=com.Tubers.AyahPath.com'},
+ {n:'GPS Map Camera & Timestamp',img:'icons/gpscamera.png',i:'pin',c:'#ff8fa3',r:1,s:'On Google Play',live:1,d:'A camera that stamps location, address, date, time, weather and a map onto photos. I took a licensed template to a policy-compliant, monetized product with a new UI and CI/CD.',t:'Android · GPS/Maps · AdMob · GitHub Actions',u:'https://play.google.com/store/apps/details?id=com.stampify.timestamp.geomarkcamera.gpsmapcamera'},
+ {n:'ParkIn: Find My Parked Car',img:'icons/parkin.png',r:1,s:'On Google Play',live:1,u:'https://play.google.com/store/apps/details?id=tubers.parkin',d:'Saves where you parked the moment your car Bluetooth disconnects, estimates the floor with the barometer, reads pillar signs like B2 C14 from a photo, and guides you back with a live arrow. No account, and the data stays on the phone.',t:'Android · Bluetooth · barometer · camera · 19 languages with RTL'},
+ {n:'Night Light: Screen Light Lamp',img:'icons/nightlight.png',r:1,s:'On Google Play',live:1,u:'https://play.google.com/store/apps/details?id=com.Tubers.Lightstudio',d:'Turns the phone screen into a night lamp, reading light or party light, with 12 screen lights, 12 animated effects, a sleep timer and a Pro subscription.',t:'Android · animated effects · subscriptions'},
+ {n:'Drone War: 3D Air Strike Game',img:'icons/dronewar.png',r:1,s:'On Google Play · 500+ downloads',live:1,u:'https://play.google.com/store/apps/details?id=com.tubers.dronewar',d:'A 3D air-combat game: fly a drone through 10 missions and endless waves, with 3 drones, 5 weapons, upgrades, daily missions and boss fights. Plays fully offline.',t:'3D game · touch controls with aim assist · offline'},
+ {n:'Excel to PDF: XLSX & Photo PDF',img:'icons/exceltopdf.png',r:1,s:'On Google Play · 10K+ downloads',live:1,u:'https://play.google.com/store/apps/details?id=com.excelto.pdf.converter',d:'Converts XLS and XLSX spreadsheets and photos to PDF, with page cropping, a built-in PDF viewer, renaming and sharing.',t:'Android · document conversion · PDF'},
+ {n:'Hidden Camera Detector: Sweep',img:'icons/sweep.png',i:'eye',c:'#3a2545',s:'On Google Play · 100K+ downloads',live:1,d:'Helps travellers check hotel and rental rooms for hidden cameras and Bluetooth trackers.',t:'Android · sensors · Bluetooth',u:'https://play.google.com/store/apps/details?id=com.hidden.devices.detector.bugs.finder'},
+ {n:'SOS World: Personal Safety',img:'icons/sosworld.png',i:'shield',c:'#3a2040',s:'On Google Play',live:1,u:'https://play.google.com/store/apps/details?id=com.tubers.sosworld',d:'Personal-safety app with SOS alerts, trusted contacts and a safety timer. Releases ship through GitHub Actions with signing keys kept in encrypted secrets.',t:'Kotlin · push alerts · CI/CD'},
+ {n:'Mic to Speaker: Bluetooth Mic',img:'icons/mic.png',i:'eye',c:'#232532',s:'On Google Play · 100K+ downloads',live:1,u:'https://play.google.com/store/apps/details?id=com.legionz.mictospeaker.bluetooth',d:'Turns a phone into a live microphone for any Bluetooth speaker, with karaoke mode, real-time echo, voice effects and echo control to cut feedback.',t:'Android · real-time audio · Bluetooth'},
+ {n:'WTMP Guard: Who Touched My Phone',img:'icons/wtmp.png',i:'eye',c:'#232532',s:'On Google Play',live:1,u:'https://play.google.com/store/apps/details?id=com.wtmp.guard',d:'Security app that takes a front-camera photo on a failed unlock and keeps an activity log, built on its own day and night design system.',t:'Kotlin · Jetpack Compose · Android 15'},
+];
+const card=a=>`<article class="app"><div class="top"><img class="ic" src="${esc(a.img)}" alt="" width="48" height="48"><div><h3>${esc(a.n)}</h3><span class="tag${a.live?' live':''}">${esc(a.s)}</span></div></div><p>${esc(a.d)}</p><span class="stackl">${esc(a.t)}</span>${a.u?`<a href="${esc(a.u)}">See it on Google Play</a>`:''}</article>`;
+const store=[
+ ['TubersX',[['AyahPath: Umrah Guide 3D, Hajj','com.Tubers.AyahPath.com','ayahpath'],['GPS Map Camera & Timestamp','com.stampify.timestamp.geomarkcamera.gpsmapcamera','gpscamera'],['ParkIn: Find My Parked Car','tubers.parkin','parkin'],['Night Light: Screen Light Lamp','com.Tubers.Lightstudio','nightlight'],['Drone War: 3D Air Strike Game','com.tubers.dronewar','dronewar'],['Excel to PDF: XLSX & Photo PDF','com.excelto.pdf.converter','exceltopdf']]],
+ ['Tubers Technologies',[['SOS World: Personal Safety','com.tubers.sosworld','sosworld'],['WTMP Guard: Who Touched My Phone','com.wtmp.guard','wtmp'],['Wedora: Nikah & Marriage','com.wedora.app','wedora'],['BrainWave: Binaural Beats','com.appnera.binauralbeats.focus','brainwave'],['Glow Party: Disco Strobe Light','tubers.discolight','glowparty'],['Mic to Speaker: Bluetooth Mic','com.legionz.mictospeaker.bluetooth','mic'],['Status Saver & Video Splitter','com.statusdownloader.statusuploader','statussaver']]],
+ ['kalemluyrr',[['Hidden Camera Detector: Sweep','com.hidden.devices.detector.bugs.finder','sweep'],['LED Banner: Scrolling Text','tubers.ledbanner.ledlight','ledbanner'],['UV Glow: Light Effects','com.tubers.blacklight','uvglow'],['Black Light: Purple UV Light','com.purplelights.blacklight.simulation','purpleuv'],['EMF: Magnetic Field Detector','com.kalemlyur.emfmeter.magnetic.field.sensor','emf'],['UV Black Light: Flashlight App','com.tubers.party.light.simulation.partylight','uvflash'],['Black Light: UV Light','com.uvlamp.uvlight.simulator','blacklightuv']]]
+];
+document.getElementById('store').innerHTML=store.map(([dev,l])=>`<div class="pub"><h3>${esc(dev)}</h3><span>${l.length} apps</span><ul>${l.map(([n,id,ic])=>`<li><a href="https://play.google.com/store/apps/details?id=${encodeURIComponent(id)}"><img src="icons/${esc(ic)}.png" alt="" width="40" height="40" loading="lazy">${esc(n)}</a></li>`).join('')}</ul></div>`).join('');
+const S=2015,E=2027,pct=y=>((y-S)/(E-S)*100).toFixed(2);
+const jobs=[
+ {r:'Head of Digital Products & Engineering',co:'Tubers Technologies · Remote, part-time',w:'Sep 2025 to now',a:2025.67,b:2026.95,now:1,p:['Set the engineering vision, roadmap and architecture for a portfolio of web and mobile apps run in parallel.','Hire, lead and mentor a 15-person cross-functional engineering team.','Write most of the app code myself, and lead the UI/UX and digital marketing teams across the full lifecycle: planning, design, development, release and growth.','Brought in CI/CD, Docker builds, automated testing, monitoring and code review standards.','Build native Android apps in Kotlin and Java with Play Billing, in-app purchases, AdMob, Firebase and 19-language RTL support.','Run Google Ads and performance marketing for app user acquisition.']},
+ {r:'IT Manager',co:'Mass Construction Company / ABR Contracting · Jeddah and Makkah',w:'Aug 2023 to Dec 2026',a:2023.58,b:2026.95,now:1,p:['Led IT across 3 construction sites and 1,000+ users, including Oracle ERP and biometric attendance.','Led a 10-person IT team and the service desk against defined SLAs.','Owned a $500K annual IT budget and cut costs by 20%.','Kept systems at 99.5% uptime and cut manual workload by 25% through automation.','Built cybersecurity, backup and disaster recovery frameworks; ITIL processes raised efficiency by 30%.']},
+ {r:'Chief Product Officer',co:'Tubers Technologies · Pakistan',w:'Jan 2020 to Apr 2023',a:2020,b:2023.3,p:['Owned product strategy, roadmap and delivery, raising customer satisfaction by 20%.','Brought in Agile and Scrum across product and engineering, shortening delivery by 30%.','Set product OKRs and drove decisions from KPIs and analytics.']},
+ {r:'Product Manager',co:'Logic Worms · Pakistan',w:'Feb 2017 to Dec 2019',a:2017.1,b:2019.95,p:['Grew user acquisition, engagement and revenue by 35%.','Owned products from concept through launch and continuous improvement.','Led engineering, design and marketing teams to launch products on time and on budget.']},
+ {r:'Digital Marketing Expert',co:'Tubers Technologies · Pakistan',w:'Aug 2015 to Dec 2016',a:2015.6,b:2016.95,p:['Managed a $20K monthly performance marketing budget.','Improved ROI by 25% through acquisition, engagement and retention work.']}
+];
+document.getElementById('tl').innerHTML=jobs.map(j=>`<div class="row"><div><h3>${esc(j.r)}</h3><div class="co">${esc(j.co)}</div><div class="when">${esc(j.w)}</div></div><div><div class="track"><i class="${j.now?'now':''}" style="left:${pct(j.a)}%;width:${(pct(j.b)-pct(j.a)).toFixed(2)}%"></i></div><ul>${j.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
+const sk=[
+ ['Engineering and product leadership',['Engineering strategy and roadmaps','System architecture','Product strategy','Team leadership and mentoring','Hiring and performance','Agile and Scrum','Jira','monday.com','Risk management','SaaS platforms','Custom ERP']],
+ ['Tech stack',['Kotlin','Java','Android','Jetpack Compose','Firebase','REST APIs','Docker','CI/CD','GitHub Actions','AI-assisted development with Claude Code']],
+ ['IT infrastructure and security',['Network infrastructure (CCNA)','Fortinet firewalls','Microsoft 365','Active Directory','Cybersecurity','ITIL and ITSM','ServiceNow','Incident management','Vendor and SLA management','IT budgeting','Oracle ERP']],
+ ['Growth and marketing',['Google Ads','Meta Ads','Performance marketing','SEO and ASO','Analytics and conversion tracking','Zapier and Buffer automation','A/B testing']]
+];
+
+/* showcase */
+const shots={'AyahPath':['ayahpath1','ayahpath2','ayahpath3'],'GPS Map':['gpscamera1','gpscamera2','gpscamera3'],'ParkIn':['parkin1','parkin2','parkin3'],'Night Light':['nightlight1','nightlight2','nightlight3'],'Drone War':['dronewar1','dronewar2'],'Excel to PDF':['exceltopdf1','exceltopdf2','exceltopdf3'],'Hidden Camera':['sweep1','sweep2','sweep3'],'SOS World':['sosworld1','sosworld2','sosworld3'],'WTMP':['wtmp1','wtmp2'],'Mic to Speaker':['mic1','mic2','mic3','mic4']};
+const wideSet=new Set(['dronewar1','dronewar2']);
+const sApps=apps.map(a=>({...a,sh:(Object.entries(shots).find(([k])=>a.n.startsWith(k))||[,[]])[1]})).filter(a=>a.sh.length);
+let cur=0,si=0,timer=null;
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('sTabs').innerHTML=sApps.map((a,i)=>`<button class="tab" role="tab" id="st${i}" aria-controls="sStage" aria-selected="${i===0}" tabindex="${i===0?0:-1}" data-i="${i}"><img src="${esc(a.img)}" alt="" width="36" height="36">${esc(a.n.split(':')[0])}${a.r?'<em class="new">New</em>':''}</button>`).join('');
+function showShot(j){
+ const a=sApps[cur];si=(j+a.sh.length)%a.sh.length;
+ const wide=wideSet.has(a.sh[si]);
+ $('sFrame').classList.toggle('wide',wide);
+ [...$('sFrame').children].forEach((im,k)=>im.classList.toggle('on',k===si));
+ [...$('sThumbs').children].forEach((t,k)=>t.setAttribute('aria-current',k===si));
+ const one=a.sh.length<2;$('sPrev').hidden=one;$('sNext').hidden=one;
+}
+function pick(i,focus){
+ cur=i;const a=sApps[i];
+ [...$('sTabs').children].forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});
+ $('sStage').setAttribute('aria-labelledby','st'+i);
+ $('sFrame').innerHTML=a.sh.map((f,k)=>`<img src="shots/${esc(f)}.jpg" alt="${esc(a.n.split(':')[0])} screen ${k+1} of ${a.sh.length}" loading="${i===0&&k===0?'eager':'lazy'}">`).join('');
+ $('sThumbs').innerHTML=a.sh.map((f,k)=>`<button class="th${wideSet.has(f)?' wide':''}" type="button" aria-label="Show screen ${k+1}" data-k="${k}"><img src="shots/${esc(f)}.jpg" alt=""></button>`).join('');
+ $('sName').textContent=a.n;$('sMeta').textContent=a.s;$('sDesc').textContent=a.d;$('sLink').href=a.u;
+ showShot(0);if(focus)$('st'+i).focus();
+}
+$('sTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){pick(+b.dataset.i);restart()}});
+$('sTabs').addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(e.key==='Home'||e.key==='End'){e.preventDefault();pick(e.key==='Home'?0:sApps.length-1,1);return}if(d){e.preventDefault();pick((cur+d+sApps.length)%sApps.length,1);restart()}});
+$('sThumbs').addEventListener('click',e=>{const b=e.target.closest('.th');if(b){showShot(+b.dataset.k);restart()}});
+$('sPrev').onclick=()=>{showShot(si-1);restart()};$('sNext').onclick=()=>{showShot(si+1);restart()};
+function tick(){const a=sApps[cur];if(si<a.sh.length-1)showShot(si+1);else pick((cur+1)%sApps.length)}
+function restart(){clearInterval(timer);if(!reduce)timer=setInterval(tick,4000)}
+const sec=$('showcase');
+sec.addEventListener('mouseenter',()=>clearInterval(timer));sec.addEventListener('mouseleave',restart);
+sec.addEventListener('focusin',()=>clearInterval(timer));
+pick(0);
+new IntersectionObserver(es=>es.forEach(en=>en.isIntersecting?restart():clearInterval(timer))).observe(sec);
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div class="sk"><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
